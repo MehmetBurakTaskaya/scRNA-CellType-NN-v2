@@ -1,0 +1,105 @@
+{
+ "repeat": 0,
+ "pool": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6"
+ ],
+ "evaluated_on": "P7",
+ "rows": [
+  {
+   "n": 500,
+   "n_trained_cells": 447,
+   "n_classes": 12,
+   "logreg": 0.8955755923673726,
+   "logreg_fit_seconds": 0.07926790000055917,
+   "svm": 0.8336488037980576,
+   "svm_fit_seconds": 0.6313583000155631,
+   "mlp": 0.8479643038098819,
+   "mlp_fit_seconds": 0.2792675000091549,
+   "mlp_epochs": 18,
+   "n_eval_classes": 12
+  },
+  {
+   "n": 1000,
+   "n_trained_cells": 965,
+   "n_classes": 17,
+   "logreg": 0.89272030651341,
+   "logreg_fit_seconds": 0.11670230000163428,
+   "svm": 0.8392156862745098,
+   "svm_fit_seconds": 3.4858448000159115,
+   "mlp": 0.8638132295719845,
+   "mlp_fit_seconds": 0.3096625000180211,
+   "mlp_epochs": 10,
+   "n_eval_classes": 17
+  },
+  {
+   "n": 2000,
+   "n_trained_cells": 1960,
+   "n_classes": 19,
+   "logreg": 0.8723404255319149,
+   "logreg_fit_seconds": 0.20749199998681433,
+   "svm": 0.8598130841121495,
+   "svm_fit_seconds": 9.589100899989717,
+   "mlp": 0.8333333333333334,
+   "mlp_fit_seconds": 0.47222870000405237,
+   "mlp_epochs": 9,
+   "n_eval_classes": 19
+  },
+  {
+   "n": 5000,
+   "n_trained_cells": 4978,
+   "n_classes": 24,
+   "logreg": 0.9183673469387755,
+   "logreg_fit_seconds": 0.6129956000077073,
+   "svm": 0.9,
+   "svm_fit_seconds": 32.000800800014986,
+   "mlp": 0.8770053475935828,
+   "mlp_fit_seconds": 0.6195893000112846,
+   "mlp_epochs": 4,
+   "n_eval_classes": 23
+  },
+  {
+   "n": 10000,
+   "n_trained_cells": 9967,
+   "n_classes": 25,
+   "logreg": 0.9166666666666666,
+   "logreg_fit_seconds": 1.9334661000175402,
+   "svm": 0.8633879781420765,
+   "svm_fit_seconds": 54.7153016999946,
+   "mlp": 0.9028571428571428,
+   "mlp_fit_seconds": 0.7938429999921937,
+   "mlp_epochs": 3,
+   "n_eval_classes": 23
+  },
+  {
+   "n": 20000,
+   "n_trained_cells": 19991,
+   "n_classes": 29,
+   "logreg": 0.903954802259887,
+   "logreg_fit_seconds": 6.187162899994291,
+   "svm": 0.8936170212765957,
+   "svm_fit_seconds": 125.28828370000701,
+   "mlp": 0.9025069637883009,
+   "mlp_fit_seconds": 1.5323344999924302,
+   "mlp_epochs": 3,
+   "n_eval_classes": 23
+  },
+  {
+   "n": 30000,
+   "n_trained_cells": 29871,
+   "n_classes": 30,
+   "logreg": 0.9072164948453608,
+   "logreg_fit_seconds": 11.943092600005912,
+   "svm": 0.8648648648648649,
+   "svm_fit_seconds": 176.6281505000079,
+   "mlp": 0.9017341040462428,
+   "mlp_fit_seconds": 1.569880099996226,
+   "mlp_epochs": 2,
+   "n_eval_classes": 23
+  }
+ ]
+}

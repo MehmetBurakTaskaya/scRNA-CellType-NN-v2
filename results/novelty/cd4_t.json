@@ -1,0 +1,116 @@
+{
+ "task": "cd4_t",
+ "left_out": [
+  "CD4 T"
+ ],
+ "label_column": "label_l1",
+ "n_fit": 19399,
+ "n_cal": 2155,
+ "n_test_unseen": 2190,
+ "n_test_known": 7790,
+ "classes": [
+  "ASDC",
+  "B intermediate",
+  "B memory",
+  "B naive",
+  "CD14 Mono",
+  "CD16 Mono",
+  "CD8 Naive",
+  "CD8 Proliferating",
+  "CD8 TCM",
+  "CD8 TEM",
+  "Eryth",
+  "HSPC",
+  "ILC",
+  "MAIT",
+  "NK",
+  "NK Proliferating",
+  "NK_CD56bright",
+  "Plasmablast",
+  "Platelet",
+  "cDC1",
+  "cDC2",
+  "dnT",
+  "gdT",
+  "pDC"
+ ],
+ "distance_threshold": 18.848286170959486,
+ "mlp_epochs": 2,
+ "methods": {
+  "logreg": {
+   "unseen_called_unknown": 17.534246575342465,
+   "known_called_unknown": 1.9640564826700897,
+   "separation": 15.570190092672375,
+   "unseen_assigned_to": {
+    "CD8 Naive": 764,
+    "CD8 TCM": 661,
+    "CD8 TEM": 198,
+    "MAIT": 77,
+    "dnT": 55,
+    "gdT": 43
+   },
+   "known_median_f1": 0.9436102769436103
+  },
+  "distance": {
+   "unseen_called_unknown": 0.0,
+   "known_called_unknown": 1.1296534017971758,
+   "separation": -1.1296534017971758,
+   "unseen_assigned_to": {
+    "CD8 Naive": 878,
+    "CD8 TCM": 769,
+    "CD8 TEM": 241,
+    "dnT": 118,
+    "MAIT": 92,
+    "gdT": 71
+   },
+   "known_median_f1": 0.927083566519666
+  },
+  "mlp_seed0": {
+   "unseen_called_unknown": 28.447488584474883,
+   "known_called_unknown": 5.173299101412067,
+   "separation": 23.274189483062816,
+   "unseen_assigned_to": {
+    "CD8 Naive": 693,
+    "CD8 TCM": 634,
+    "CD8 TEM": 166,
+    "MAIT": 58,
+    "gdT": 13,
+    "dnT": 2
+   },
+   "known_median_f1": 0.9640243223687872
+  },
+  "mlp_seed1": {
+   "unseen_called_unknown": 28.356164383561644,
+   "known_called_unknown": 4.839537869062901,
+   "separation": 23.516626514498743,
+   "unseen_assigned_to": {
+    "CD8 TCM": 716,
+    "CD8 Naive": 611,
+    "CD8 TEM": 182,
+    "MAIT": 53,
+    "gdT": 4,
+    "dnT": 2
+   },
+   "known_median_f1": 0.9569238108218618
+  },
+  "mlp_seed2": {
+   "unseen_called_unknown": 24.06392694063927,
+   "known_called_unknown": 4.96790757381258,
+   "separation": 19.096019366826688,
+   "unseen_assigned_to": {
+    "CD8 Naive": 914,
+    "CD8 TCM": 540,
+    "CD8 TEM": 156,
+    "MAIT": 43,
+    "gdT": 10
+   },
+   "known_median_f1": 0.9657064471879286
+  },
+  "mlp": {
+   "unseen_called_unknown": 26.9558599695586,
+   "known_called_unknown": 4.993581514762516,
+   "separation": 21.96227845479608,
+   "known_median_f1": 0.9622181934595259
+  }
+ }
+}

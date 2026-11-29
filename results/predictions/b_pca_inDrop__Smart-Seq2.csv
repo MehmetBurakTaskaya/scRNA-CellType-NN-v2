@@ -1,0 +1,274 @@
+cell,true,logreg,svm,nearest_centroid,knn,mlp_seed0,mlp_seed1,mlp_seed2
+pbmc2_SM2_Cell_1,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_102,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_118,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_127,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_131,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_133,CD14+ monocyte,CD16+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_137,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_141,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_151,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_155,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_161,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_179,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_186,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_19,B cell,CD16+ monocyte,CD14+ monocyte,Plasmacytoid dendritic cell,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_212,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_219,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_244,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_25,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_253,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_32,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_332,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_35,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_350,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_356,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_366,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_382,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_62,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_7,CD16+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_101,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_106,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_114,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_115,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_12,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_123,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_128,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_132,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_136,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_140,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_146,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_150,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_160,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_17,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_175,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_176,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_178,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_18,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_181,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_205,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_21,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_211,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_220,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_227,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_237,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_24,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_242,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_247,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_249,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_252,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_255,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_257,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_267,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_282,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_285,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_289,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_30,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_302,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_306,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_311,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_322,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_329,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_333,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_334,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_337,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_345,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_360,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_363,Natural killer cell,B cell,Cytotoxic T cell,B cell,Cytotoxic T cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_365,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_377,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_4,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_42,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_43,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_46,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_55,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_6,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_61,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_63,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_66,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_68,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_69,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_74,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_77,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_78,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_83,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_87,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_89,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_91,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_92,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_93,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_97,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_99,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_105,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_113,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,Cytotoxic T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_13,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_135,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_142,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_143,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_145,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell
+pbmc2_SM2_Cell_147,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_148,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_149,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_152,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_169,CD4+ T cell,Cytotoxic T cell,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_177,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_180,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_191,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_194,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_196,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_202,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_207,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_209,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_214,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_216,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_246,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_26,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_265,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_269,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_273,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_275,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_297,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_309,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_313,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_316,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_325,CD4+ T cell,Cytotoxic T cell,Plasmacytoid dendritic cell,CD4+ T cell,CD14+ monocyte,Cytotoxic T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_34,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell
+pbmc2_SM2_Cell_343,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_349,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_352,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_355,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_378,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_380,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_5,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_50,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell
+pbmc2_SM2_Cell_53,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_54,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_65,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_67,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_72,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_8,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_81,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_9,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_90,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD14+ monocyte,Cytotoxic T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_96,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_11,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_119,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_130,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_134,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_153,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_166,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_168,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_170,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_174,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_187,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_195,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_199,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_200,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_204,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_208,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_210,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_217,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_221,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_223,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_225,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_231,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_233,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_234,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_241,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_243,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_250,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_254,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_258,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_259,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_262,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_270,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_276,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_278,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_287,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_290,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_295,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_296,B cell,Plasmacytoid dendritic cell,CD14+ monocyte,Plasmacytoid dendritic cell,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_3,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_301,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_304,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_307,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_31,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_315,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_317,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_318,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_326,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_338,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_339,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_342,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_347,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_348,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_369,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_372,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_383,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_60,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_98,B cell,B cell,B cell,B cell,B cell,B cell,B cell,B cell
+pbmc2_SM2_Cell_111,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_112,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_124,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_129,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_138,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_14,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_154,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_159,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_163,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_171,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_185,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_188,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_190,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_2,Natural killer cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_20,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_203,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_215,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_22,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_226,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_23,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_230,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_236,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_239,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_256,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_261,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_27,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_271,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_277,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_281,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_286,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_292,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_298,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_300,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,CD4+ T cell
+pbmc2_SM2_Cell_303,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_310,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_319,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_320,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_321,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_324,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_33,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_341,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_353,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_362,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_368,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_373,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_384,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_40,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell,Cytotoxic T cell,Cytotoxic T cell,CD4+ T cell
+pbmc2_SM2_Cell_41,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_47,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_48,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_49,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,CD14+ monocyte,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_70,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_79,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_80,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_86,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_94,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell,Cytotoxic T cell
+pbmc2_SM2_Cell_144,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_157,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_167,CD16+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_206,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_264,CD16+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte,CD14+ monocyte
+pbmc2_SM2_Cell_361,CD16+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_370,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_44,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte
+pbmc2_SM2_Cell_58,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte,CD14+ monocyte,CD16+ monocyte,CD16+ monocyte,CD16+ monocyte

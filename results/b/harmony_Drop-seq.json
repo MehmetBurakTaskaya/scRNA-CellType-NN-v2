@@ -1,0 +1,1240 @@
+{
+ "arm": "harmony",
+ "train": "Drop-seq",
+ "classes": [
+  "B cell",
+  "CD14+ monocyte",
+  "CD16+ monocyte",
+  "CD4+ T cell",
+  "Cytotoxic T cell",
+  "Dendritic cell",
+  "Megakaryocyte",
+  "Natural killer cell",
+  "Plasmacytoid dendritic cell"
+ ],
+ "n_train": 3222,
+ "pca_explained_variance": 0.16848227381706238,
+ "pairs": {
+  "10Xv2": {
+   "n_test": 3362,
+   "mlp_epochs": 14,
+   "fit_seconds": {
+    "logreg": 0.2060543000116013,
+    "svm": 0.2785366000025533,
+    "nearest_centroid": 0.0020718000014312565,
+    "knn": 0.0022535000171046704,
+    "mlp_seed0": 0.5441530999960378,
+    "mlp_seed1": 0.5507445000112057,
+    "mlp_seed2": 0.5401313999900594
+   },
+   "harmony_seconds": 4.9911222999799065,
+   "metrics": {
+    "logreg": {
+     "median_f1": 0.8571428571428571,
+     "macro_f1": 0.8277135565317792,
+     "f1": {
+      "B cell": 0.9953488372093023,
+      "CD14+ monocyte": 0.8690176322418136,
+      "CD16+ monocyte": 0.5952380952380952,
+      "CD4+ T cell": 0.90230179028133,
+      "Cytotoxic T cell": 0.79702300405954,
+      "Dendritic cell": 0.85,
+      "Megakaryocyte": 0.8571428571428571,
+      "Natural killer cell": 0.6325301204819277,
+      "Plasmacytoid dendritic cell": 0.9508196721311475
+     },
+     "accuracy": 0.8768590124925639,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "svm": {
+     "median_f1": 0.9117647058823529,
+     "macro_f1": 0.8106883999373656,
+     "f1": {
+      "B cell": 0.9924898902368573,
+      "CD14+ monocyte": 0.9339735894357744,
+      "CD16+ monocyte": 0.7299270072992701,
+      "CD4+ T cell": 0.899390243902439,
+      "Cytotoxic T cell": 0.7488524590163934,
+      "Dendritic cell": 0.9290322580645162,
+      "Megakaryocyte": 0.9117647058823529,
+      "Natural killer cell": 0.20161290322580644,
+      "Plasmacytoid dendritic cell": 0.9491525423728814
+     },
+     "accuracy": 0.8655562165377751,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "nearest_centroid": {
+     "median_f1": 0.8457142857142858,
+     "macro_f1": 0.8287711236102315,
+     "f1": {
+      "B cell": 0.9889083479276124,
+      "CD14+ monocyte": 0.8459530026109661,
+      "CD16+ monocyte": 0.5524861878453039,
+      "CD4+ T cell": 0.9000482858522453,
+      "Cytotoxic T cell": 0.7663398692810458,
+      "Dendritic cell": 0.8457142857142858,
+      "Megakaryocyte": 0.7692307692307693,
+      "Natural killer cell": 0.8066528066528067,
+      "Plasmacytoid dendritic cell": 0.9836065573770492
+     },
+     "accuracy": 0.8744794765020821,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "knn": {
+     "median_f1": 0.8694789081885856,
+     "macro_f1": 0.7902248746762257,
+     "f1": {
+      "B cell": 0.9936009307737056,
+      "CD14+ monocyte": 0.9437428243398392,
+      "CD16+ monocyte": 0.8979591836734694,
+      "CD4+ T cell": 0.8694789081885856,
+      "Cytotoxic T cell": 0.7084967320261438,
+      "Dendritic cell": 0.8633093525179856,
+      "Megakaryocyte": 0.6666666666666666,
+      "Natural killer cell": 0.2032520325203252,
+      "Plasmacytoid dendritic cell": 0.9655172413793104
+     },
+     "accuracy": 0.8494943486020226,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp_seed0": {
+     "median_f1": 0.8973577235772358,
+     "macro_f1": 0.8607898936101372,
+     "f1": {
+      "B cell": 0.9936231884057971,
+      "CD14+ monocyte": 0.9113300492610837,
+      "CD16+ monocyte": 0.746268656716418,
+      "CD4+ T cell": 0.8973577235772358,
+      "Cytotoxic T cell": 0.7894371091035441,
+      "Dendritic cell": 0.8444444444444444,
+      "Megakaryocyte": 0.9411764705882353,
+      "Natural killer cell": 0.6568047337278107,
+      "Plasmacytoid dendritic cell": 0.9666666666666667
+     },
+     "accuracy": 0.8851873884592505,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp_seed1": {
+     "median_f1": 0.8981670061099797,
+     "macro_f1": 0.8616871415602356,
+     "f1": {
+      "B cell": 0.994199535962877,
+      "CD14+ monocyte": 0.907292954264524,
+      "CD16+ monocyte": 0.7142857142857143,
+      "CD4+ T cell": 0.8981670061099797,
+      "Cytotoxic T cell": 0.793584379358438,
+      "Dendritic cell": 0.8539325842696629,
+      "Megakaryocyte": 0.9411764705882353,
+      "Natural killer cell": 0.6858789625360231,
+      "Plasmacytoid dendritic cell": 0.9666666666666667
+     },
+     "accuracy": 0.8866745984533017,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp_seed2": {
+     "median_f1": 0.9006085192697769,
+     "macro_f1": 0.8596711505106751,
+     "f1": {
+      "B cell": 0.9953542392566783,
+      "CD14+ monocyte": 0.9126691266912669,
+      "CD16+ monocyte": 0.6944444444444444,
+      "CD4+ T cell": 0.9006085192697769,
+      "Cytotoxic T cell": 0.7861591695501731,
+      "Dendritic cell": 0.8994082840236687,
+      "Megakaryocyte": 0.9552238805970149,
+      "Natural killer cell": 0.6265060240963856,
+      "Plasmacytoid dendritic cell": 0.9666666666666667
+     },
+     "accuracy": 0.8848899464604402,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp": {
+     "median_f1": 0.8987110829856642,
+     "median_f1_sd": 0.0016923158374405028,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    }
+   }
+  },
+  "Drop-seq": {
+   "n_test": 3362,
+   "mlp_epochs": 9,
+   "fit_seconds": {
+    "logreg": 0.17233329999726266,
+    "svm": 0.2471400999929756,
+    "nearest_centroid": 0.0018650999991223216,
+    "knn": 0.0020207999914418906,
+    "mlp_seed0": 0.3574625999899581,
+    "mlp_seed1": 0.35209539998322725,
+    "mlp_seed2": 0.3547596000134945
+   },
+   "harmony_seconds": 7.630337100010365,
+   "metrics": {
+    "logreg": {
+     "median_f1": 0.8162609251907431,
+     "macro_f1": 0.7957164602281778,
+     "f1": {
+      "B cell": 0.9794816414686826,
+      "CD14+ monocyte": 0.6415094339622641,
+      "CD16+ monocyte": 0.9263157894736842,
+      "CD4+ T cell": 0.8872442316064432,
+      "Cytotoxic T cell": 0.745277618775043,
+      "Natural killer cell": 0.5944700460829493
+     },
+     "accuracy": 0.8381915526472338,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "svm": {
+     "median_f1": 0.7990624670048265,
+     "macro_f1": 0.7361054388602755,
+     "f1": {
+      "B cell": 0.9797872340425532,
+      "CD14+ monocyte": 0.6698564593301436,
+      "CD16+ monocyte": 0.9387755102040817,
+      "CD4+ T cell": 0.8914431673052363,
+      "Cytotoxic T cell": 0.7066817667044167,
+      "Natural killer cell": 0.23008849557522124
+     },
+     "accuracy": 0.8170731707317073,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "nearest_centroid": {
+     "median_f1": 0.8472233705387902,
+     "macro_f1": 0.8321467756484092,
+     "f1": {
+      "B cell": 0.9781420765027322,
+      "CD14+ monocyte": 0.6363636363636364,
+      "CD16+ monocyte": 0.9347826086956522,
+      "CD4+ T cell": 0.8910569105691057,
+      "Cytotoxic T cell": 0.7491455912508544,
+      "Natural killer cell": 0.8033898305084746
+     },
+     "accuracy": 0.8572278405710886,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "knn": {
+     "median_f1": 0.7213842975206612,
+     "macro_f1": 0.6837048283706512,
+     "f1": {
+      "B cell": 0.9810503519220357,
+      "CD14+ monocyte": 0.5882352941176471,
+      "CD16+ monocyte": 0.775,
+      "CD4+ T cell": 0.8614357262103506,
+      "Cytotoxic T cell": 0.6677685950413224,
+      "Natural killer cell": 0.2287390029325513
+     },
+     "accuracy": 0.7953599048185603,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed0": {
+     "median_f1": 0.8242426616879812,
+     "macro_f1": 0.7949223617108575,
+     "f1": {
+      "B cell": 0.9818376068376068,
+      "CD14+ monocyte": 0.6078431372549019,
+      "CD16+ monocyte": 0.9387755102040817,
+      "CD4+ T cell": 0.890061565523307,
+      "Cytotoxic T cell": 0.7584237578526556,
+      "Natural killer cell": 0.5925925925925926
+     },
+     "accuracy": 0.8420582986317668,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed1": {
+     "median_f1": 0.8167511148643644,
+     "macro_f1": 0.7786593517414849,
+     "f1": {
+      "B cell": 0.9828693790149893,
+      "CD14+ monocyte": 0.6057692307692307,
+      "CD16+ monocyte": 0.9375,
+      "CD4+ T cell": 0.8874172185430463,
+      "Cytotoxic T cell": 0.7460850111856824,
+      "Natural killer cell": 0.5123152709359606
+     },
+     "accuracy": 0.8334324806662701,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed2": {
+     "median_f1": 0.8264263362759814,
+     "macro_f1": 0.8006552014750831,
+     "f1": {
+      "B cell": 0.9823812066203951,
+      "CD14+ monocyte": 0.5870646766169154,
+      "CD16+ monocyte": 0.9387755102040817,
+      "CD4+ T cell": 0.8921739130434783,
+      "Cytotoxic T cell": 0.7606787595084845,
+      "Natural killer cell": 0.6428571428571429
+     },
+     "accuracy": 0.84622248661511,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp": {
+     "median_f1": 0.8224733709427756,
+     "median_f1_sd": 0.005074472351560869,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    }
+   }
+  },
+  "inDrop": {
+   "n_test": 3362,
+   "mlp_epochs": 11,
+   "fit_seconds": {
+    "logreg": 0.2119685999932699,
+    "svm": 0.32089950001682155,
+    "nearest_centroid": 0.001962199981790036,
+    "knn": 0.0017481999821029603,
+    "mlp_seed0": 0.42939340000157245,
+    "mlp_seed1": 0.4272771000105422,
+    "mlp_seed2": 0.4317081000190228
+   },
+   "harmony_seconds": 6.807817600027192,
+   "metrics": {
+    "logreg": {
+     "median_f1": 0.717948717948718,
+     "macro_f1": 0.7034954576023692,
+     "f1": {
+      "B cell": 0.9687726942628904,
+      "CD14+ monocyte": 0.717948717948718,
+      "CD16+ monocyte": 0.4655493482309125,
+      "CD4+ T cell": 0.8081761006289309,
+      "Cytotoxic T cell": 0.745819397993311,
+      "Dendritic cell": 0.5195729537366548,
+      "Megakaryocyte": 0.6984126984126984,
+      "Natural killer cell": 0.5405405405405406,
+      "Plasmacytoid dendritic cell": 0.8666666666666667
+     },
+     "accuracy": 0.7581796549672813,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "svm": {
+     "median_f1": 0.7918552036199095,
+     "macro_f1": 0.7088067115255505,
+     "f1": {
+      "B cell": 0.9482636428065202,
+      "CD14+ monocyte": 0.7918552036199095,
+      "CD16+ monocyte": 0.5387755102040817,
+      "CD4+ T cell": 0.8289269051321928,
+      "Cytotoxic T cell": 0.727427597955707,
+      "Dendritic cell": 0.6868686868686869,
+      "Megakaryocyte": 0.8,
+      "Natural killer cell": 0.19047619047619047,
+      "Plasmacytoid dendritic cell": 0.8666666666666667
+     },
+     "accuracy": 0.7831647828673408,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "nearest_centroid": {
+     "median_f1": 0.6826347305389222,
+     "macro_f1": 0.6997857641369197,
+     "f1": {
+      "B cell": 0.9712177121771217,
+      "CD14+ monocyte": 0.6768665850673194,
+      "CD16+ monocyte": 0.4158790170132325,
+      "CD4+ T cell": 0.7965860597439545,
+      "Cytotoxic T cell": 0.692822966507177,
+      "Dendritic cell": 0.4882943143812709,
+      "Megakaryocyte": 0.6557377049180327,
+      "Natural killer cell": 0.6826347305389222,
+      "Plasmacytoid dendritic cell": 0.9180327868852459
+     },
+     "accuracy": 0.737061273051755,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "knn": {
+     "median_f1": 0.6123032904148784,
+     "macro_f1": 0.608706432499438,
+     "f1": {
+      "B cell": 0.9629090909090909,
+      "CD14+ monocyte": 0.7329902801600915,
+      "CD16+ monocyte": 0.4429065743944637,
+      "CD4+ T cell": 0.7281760113555713,
+      "Cytotoxic T cell": 0.6123032904148784,
+      "Dendritic cell": 0.4107142857142857,
+      "Megakaryocyte": 0.5862068965517241,
+      "Natural killer cell": 0.18072289156626506,
+      "Plasmacytoid dendritic cell": 0.8214285714285714
+     },
+     "accuracy": 0.7165377751338489,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp_seed0": {
+     "median_f1": 0.7765776009096077,
+     "macro_f1": 0.7444522558217712,
+     "f1": {
+      "B cell": 0.9688631426502534,
+      "CD14+ monocyte": 0.7765776009096077,
+      "CD16+ monocyte": 0.5038167938931297,
+      "CD4+ T cell": 0.8379254457050244,
+      "Cytotoxic T cell": 0.7569856054191363,
+      "Dendritic cell": 0.6666666666666666,
+      "Megakaryocyte": 0.7941176470588235,
+      "Natural killer cell": 0.5137614678899083,
+      "Plasmacytoid dendritic cell": 0.8813559322033898
+     },
+     "accuracy": 0.7903033908387864,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp_seed1": {
+     "median_f1": 0.763447079236553,
+     "macro_f1": 0.7544636580989087,
+     "f1": {
+      "B cell": 0.9654178674351584,
+      "CD14+ monocyte": 0.763447079236553,
+      "CD16+ monocyte": 0.5038461538461538,
+      "CD4+ T cell": 0.8287292817679558,
+      "Cytotoxic T cell": 0.759581881533101,
+      "Dendritic cell": 0.6858974358974359,
+      "Megakaryocyte": 0.8115942028985508,
+      "Natural killer cell": 0.575107296137339,
+      "Plasmacytoid dendritic cell": 0.896551724137931
+     },
+     "accuracy": 0.7882212968471148,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp_seed2": {
+     "median_f1": 0.7588028169014085,
+     "macro_f1": 0.7440103499661864,
+     "f1": {
+      "B cell": 0.9674620390455532,
+      "CD14+ monocyte": 0.7348394768133175,
+      "CD16+ monocyte": 0.46996466431095407,
+      "CD4+ T cell": 0.835820895522388,
+      "Cytotoxic T cell": 0.7588028169014085,
+      "Dendritic cell": 0.6788990825688074,
+      "Megakaryocyte": 0.8285714285714286,
+      "Natural killer cell": 0.5550660792951542,
+      "Plasmacytoid dendritic cell": 0.8666666666666667
+     },
+     "accuracy": 0.776918500892326,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 3362,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    },
+    "mlp": {
+     "median_f1": 0.7662758323491897,
+     "median_f1_sd": 0.009218845901940364,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Natural killer cell",
+      "Plasmacytoid dendritic cell"
+     ]
+    }
+   }
+  },
+  "Seq-Well": {
+   "n_test": 551,
+   "mlp_epochs": 14,
+   "fit_seconds": {
+    "logreg": 0.17918430001009256,
+    "svm": 0.26378519998979755,
+    "nearest_centroid": 0.00302990002091974,
+    "knn": 0.002868799987481907,
+    "mlp_seed0": 0.5396757000125945,
+    "mlp_seed1": 0.5398721999954432,
+    "mlp_seed2": 0.543221200001426
+   },
+   "harmony_seconds": 6.931662699993467,
+   "metrics": {
+    "logreg": {
+     "median_f1": 0.8048984821604573,
+     "macro_f1": 0.8155513426238404,
+     "f1": {
+      "B cell": 0.9681978798586572,
+      "CD14+ monocyte": 0.6842105263157895,
+      "CD4+ T cell": 0.7940074906367042,
+      "Cytotoxic T cell": 0.8157894736842105
+     },
+     "accuracy": 0.7840290381125227,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "svm": {
+     "median_f1": 0.7905109489051095,
+     "macro_f1": 0.813605891088496,
+     "f1": {
+      "B cell": 0.971830985915493,
+      "CD14+ monocyte": 0.7015706806282722,
+      "CD4+ T cell": 0.781021897810219,
+      "Cytotoxic T cell": 0.8
+     },
+     "accuracy": 0.7803992740471869,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "nearest_centroid": {
+     "median_f1": 0.7233075300862493,
+     "macro_f1": 0.7591448044696479,
+     "f1": {
+      "B cell": 0.967741935483871,
+      "CD14+ monocyte": 0.6222222222222222,
+      "CD4+ T cell": 0.7667731629392971,
+      "Cytotoxic T cell": 0.6798418972332015
+     },
+     "accuracy": 0.720508166969147,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "knn": {
+     "median_f1": 0.7522012578616353,
+     "macro_f1": 0.7874229535595938,
+     "f1": {
+      "B cell": 0.9642857142857143,
+      "CD14+ monocyte": 0.8,
+      "CD4+ T cell": 0.7044025157232704,
+      "Cytotoxic T cell": 0.6810035842293907
+     },
+     "accuracy": 0.7695099818511797,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "mlp_seed0": {
+     "median_f1": 0.786585597567927,
+     "macro_f1": 0.8064633112202835,
+     "f1": {
+      "B cell": 0.971830985915493,
+      "CD14+ monocyte": 0.6808510638297872,
+      "CD4+ T cell": 0.7942238267148014,
+      "Cytotoxic T cell": 0.7789473684210526
+     },
+     "accuracy": 0.7676950998185118,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "mlp_seed1": {
+     "median_f1": 0.7943619431160333,
+     "macro_f1": 0.8068053847035566,
+     "f1": {
+      "B cell": 0.971830985915493,
+      "CD14+ monocyte": 0.6666666666666666,
+      "CD4+ T cell": 0.7956204379562044,
+      "Cytotoxic T cell": 0.7931034482758621
+     },
+     "accuracy": 0.7695099818511797,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "mlp_seed2": {
+     "median_f1": 0.8043332277478619,
+     "macro_f1": 0.8170820323104762,
+     "f1": {
+      "B cell": 0.971830985915493,
+      "CD14+ monocyte": 0.6878306878306878,
+      "CD4+ T cell": 0.8072727272727273,
+      "Cytotoxic T cell": 0.8013937282229965
+     },
+     "accuracy": 0.778584392014519,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 551,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    },
+    "mlp": {
+     "median_f1": 0.795093589477274,
+     "median_f1_sd": 0.008896407929573111,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell"
+     ]
+    }
+   }
+  },
+  "Smart-Seq2": {
+   "n_test": 273,
+   "mlp_epochs": 14,
+   "fit_seconds": {
+    "logreg": 0.29210600000806153,
+    "svm": 0.3792890000040643,
+    "nearest_centroid": 0.001833299989812076,
+    "knn": 0.0020911000028718263,
+    "mlp_seed0": 0.5418819000187796,
+    "mlp_seed1": 0.5397724999929778,
+    "mlp_seed2": 0.5452795999881346
+   },
+   "harmony_seconds": 5.663282199995592,
+   "metrics": {
+    "logreg": {
+     "median_f1": 0.8391304347826087,
+     "macro_f1": 0.8279107470074486,
+     "f1": {
+      "B cell": 0.9821428571428571,
+      "CD14+ monocyte": 0.8260869565217391,
+      "CD16+ monocyte": 1.0,
+      "CD4+ T cell": 0.8521739130434782,
+      "Cytotoxic T cell": 0.735632183908046,
+      "Natural killer cell": 0.5714285714285714
+     },
+     "accuracy": 0.7948717948717948,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "svm": {
+     "median_f1": 0.8458333333333333,
+     "macro_f1": 0.7424284150124216,
+     "f1": {
+      "B cell": 0.9734513274336283,
+      "CD14+ monocyte": 0.875,
+      "CD16+ monocyte": 1.0,
+      "CD4+ T cell": 0.8166666666666667,
+      "Cytotoxic T cell": 0.6413043478260869,
+      "Natural killer cell": 0.14814814814814814
+     },
+     "accuracy": 0.7252747252747253,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "nearest_centroid": {
+     "median_f1": 0.7969865186360032,
+     "macro_f1": 0.7474739036128123,
+     "f1": {
+      "B cell": 0.9821428571428571,
+      "CD14+ monocyte": 0.3125,
+      "CD16+ monocyte": 0.7692307692307693,
+      "CD4+ T cell": 0.8376068376068376,
+      "Cytotoxic T cell": 0.7586206896551724,
+      "Natural killer cell": 0.8247422680412371
+     },
+     "accuracy": 0.7838827838827839,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "knn": {
+     "median_f1": 0.7881511371973587,
+     "macro_f1": 0.7514106572985471,
+     "f1": {
+      "B cell": 0.9821428571428571,
+      "CD14+ monocyte": 0.7659574468085106,
+      "CD16+ monocyte": 0.8888888888888888,
+      "CD4+ T cell": 0.8103448275862069,
+      "Cytotoxic T cell": 0.6740331491712708,
+      "Natural killer cell": 0.3870967741935484
+     },
+     "accuracy": 0.7362637362637363,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed0": {
+     "median_f1": 0.8368347338935574,
+     "macro_f1": 0.8194372554802519,
+     "f1": {
+      "B cell": 0.9821428571428571,
+      "CD14+ monocyte": 0.8333333333333334,
+      "CD16+ monocyte": 0.9473684210526315,
+      "CD4+ T cell": 0.8403361344537815,
+      "Cytotoxic T cell": 0.7218934911242604,
+      "Natural killer cell": 0.5915492957746479
+     },
+     "accuracy": 0.7912087912087912,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed1": {
+     "median_f1": 0.8298898071625345,
+     "macro_f1": 0.8158434869297095,
+     "f1": {
+      "B cell": 0.9821428571428571,
+      "CD14+ monocyte": 0.8333333333333334,
+      "CD16+ monocyte": 0.9473684210526315,
+      "CD4+ T cell": 0.8264462809917356,
+      "Cytotoxic T cell": 0.703030303030303,
+      "Natural killer cell": 0.6027397260273972
+     },
+     "accuracy": 0.7838827838827839,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed2": {
+     "median_f1": 0.8319209039548023,
+     "macro_f1": 0.808896674894608,
+     "f1": {
+      "B cell": 0.9821428571428571,
+      "CD14+ monocyte": 0.8333333333333334,
+      "CD16+ monocyte": 0.9473684210526315,
+      "CD4+ T cell": 0.8305084745762712,
+      "Cytotoxic T cell": 0.7093023255813954,
+      "Natural killer cell": 0.5507246376811594
+     },
+     "accuracy": 0.7802197802197802,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp": {
+     "median_f1": 0.8328818150036313,
+     "median_f1_sd": 0.0035707862380210805,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD16+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    }
+   }
+  },
+  "CEL-Seq2": {
+   "n_test": 273,
+   "mlp_epochs": 9,
+   "fit_seconds": {
+    "logreg": 0.1982846999890171,
+    "svm": 0.366679099999601,
+    "nearest_centroid": 0.00235280001652427,
+    "knn": 0.0032905000261962414,
+    "mlp_seed0": 0.3553032999916468,
+    "mlp_seed1": 0.35461740000755526,
+    "mlp_seed2": 0.3856044999847654
+   },
+   "harmony_seconds": 5.732532800000627,
+   "metrics": {
+    "logreg": {
+     "median_f1": 0.7368421052631579,
+     "macro_f1": 0.6765170409490485,
+     "f1": {
+      "B cell": 0.9558823529411765,
+      "CD14+ monocyte": 0.42105263157894735,
+      "CD4+ T cell": 0.8402366863905325,
+      "Cytotoxic T cell": 0.7368421052631579,
+      "Natural killer cell": 0.42857142857142855
+     },
+     "accuracy": 0.7765567765567766,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "svm": {
+     "median_f1": 0.6966292134831461,
+     "macro_f1": 0.6246338889316196,
+     "f1": {
+      "B cell": 0.9701492537313433,
+      "CD14+ monocyte": 0.5,
+      "CD4+ T cell": 0.8421052631578947,
+      "Cytotoxic T cell": 0.6966292134831461,
+      "Natural killer cell": 0.11428571428571428
+     },
+     "accuracy": 0.7545787545787546,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "nearest_centroid": {
+     "median_f1": 0.8333333333333334,
+     "macro_f1": 0.7104455486034433,
+     "f1": {
+      "B cell": 0.9848484848484849,
+      "CD14+ monocyte": 0.125,
+      "CD4+ T cell": 0.8538011695906432,
+      "Cytotoxic T cell": 0.7552447552447552,
+      "Natural killer cell": 0.8333333333333334
+     },
+     "accuracy": 0.8168498168498168,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "knn": {
+     "median_f1": 0.6486486486486487,
+     "macro_f1": 0.5641831245432671,
+     "f1": {
+      "B cell": 0.9701492537313433,
+      "CD14+ monocyte": 0.42105263157894735,
+      "CD4+ T cell": 0.7810650887573964,
+      "Cytotoxic T cell": 0.6486486486486487,
+      "Natural killer cell": 0.0
+     },
+     "accuracy": 0.7142857142857143,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed0": {
+     "median_f1": 0.7303370786516854,
+     "macro_f1": 0.6743076631260269,
+     "f1": {
+      "B cell": 0.9701492537313433,
+      "CD14+ monocyte": 0.4444444444444444,
+      "CD4+ T cell": 0.8363636363636363,
+      "Cytotoxic T cell": 0.7303370786516854,
+      "Natural killer cell": 0.3902439024390244
+     },
+     "accuracy": 0.7728937728937729,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed1": {
+     "median_f1": 0.7039106145251397,
+     "macro_f1": 0.6464767322331353,
+     "f1": {
+      "B cell": 0.9701492537313433,
+      "CD14+ monocyte": 0.47058823529411764,
+      "CD4+ T cell": 0.8313253012048193,
+      "Cytotoxic T cell": 0.7039106145251397,
+      "Natural killer cell": 0.2564102564102564
+     },
+     "accuracy": 0.7545787545787546,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp_seed2": {
+     "median_f1": 0.7218934911242604,
+     "macro_f1": 0.6938202475371781,
+     "f1": {
+      "B cell": 0.9774436090225563,
+      "CD14+ monocyte": 0.4444444444444444,
+      "CD4+ T cell": 0.8470588235294118,
+      "Cytotoxic T cell": 0.7218934911242604,
+      "Natural killer cell": 0.4782608695652174
+     },
+     "accuracy": 0.7802197802197802,
+     "pct_unlabeled": 0.0,
+     "n_evaluated": 273,
+     "n_removed_untrained_class": 0,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    },
+    "mlp": {
+     "median_f1": 0.7187137281003618,
+     "median_f1_sd": 0.01349713566739314,
+     "classes": [
+      "B cell",
+      "CD14+ monocyte",
+      "CD4+ T cell",
+      "Cytotoxic T cell",
+      "Natural killer cell"
+     ]
+    }
+   }
+  }
+ }
+}

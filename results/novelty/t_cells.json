@@ -1,0 +1,107 @@
+{
+ "task": "t_cells",
+ "left_out": [
+  "CD4 T",
+  "CD8 T",
+  "other T"
+ ],
+ "label_column": "label_l1",
+ "n_fit": 14160,
+ "n_cal": 1573,
+ "n_test_unseen": 4299,
+ "n_test_known": 5681,
+ "classes": [
+  "ASDC",
+  "B intermediate",
+  "B memory",
+  "B naive",
+  "CD14 Mono",
+  "CD16 Mono",
+  "Eryth",
+  "HSPC",
+  "ILC",
+  "NK",
+  "NK Proliferating",
+  "NK_CD56bright",
+  "Plasmablast",
+  "Platelet",
+  "cDC1",
+  "cDC2",
+  "pDC"
+ ],
+ "distance_threshold": 23.333045036315912,
+ "mlp_epochs": 1,
+ "methods": {
+  "logreg": {
+   "unseen_called_unknown": 13.700860665270993,
+   "known_called_unknown": 1.3377926421404682,
+   "separation": 12.363068023130523,
+   "unseen_assigned_to": {
+    "Platelet": 2142,
+    "NK": 1362,
+    "ILC": 160,
+    "NK_CD56bright": 24,
+    "NK Proliferating": 14,
+    "B intermediate": 4
+   },
+   "known_median_f1": 0.9608540925266904
+  },
+  "distance": {
+   "unseen_called_unknown": 0.0,
+   "known_called_unknown": 1.0561520859003697,
+   "separation": -1.0561520859003697,
+   "unseen_assigned_to": {
+    "Platelet": 2447,
+    "NK": 1448,
+    "ILC": 303,
+    "NK_CD56bright": 47,
+    "B intermediate": 18,
+    "NK Proliferating": 17
+   },
+   "known_median_f1": 0.9397590361445783
+  },
+  "mlp_seed0": {
+   "unseen_called_unknown": 62.3633403117004,
+   "known_called_unknown": 3.9429677873613804,
+   "separation": 58.420372524339015,
+   "unseen_assigned_to": {
+    "NK": 1432,
+    "Platelet": 169,
+    "NK Proliferating": 13,
+    "NK_CD56bright": 4
+   },
+   "known_median_f1": 0.9755351681957186
+  },
+  "mlp_seed1": {
+   "unseen_called_unknown": 60.6885322167946,
+   "known_called_unknown": 3.8901601830663615,
+   "separation": 56.798372033728235,
+   "unseen_assigned_to": {
+    "NK": 1416,
+    "Platelet": 261,
+    "NK Proliferating": 12,
+    "NK_CD56bright": 1
+   },
+   "known_median_f1": 0.9804469273743017
+  },
+  "mlp_seed2": {
+   "unseen_called_unknown": 67.22493603163527,
+   "known_called_unknown": 3.678929765886288,
+   "separation": 63.54600626574898,
+   "unseen_assigned_to": {
+    "NK": 1351,
+    "ILC": 31,
+    "NK_CD56bright": 12,
+    "NK Proliferating": 12,
+    "Platelet": 3
+   },
+   "known_median_f1": 0.9774011299435028
+  },
+  "mlp": {
+   "unseen_called_unknown": 63.42560285337675,
+   "known_called_unknown": 3.8373525787713434,
+   "separation": 59.58825027460541,
+   "known_median_f1": 0.9777944085045078
+  }
+ }
+}

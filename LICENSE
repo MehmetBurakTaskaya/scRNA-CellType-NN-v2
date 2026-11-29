@@ -22,8 +22,12 @@ SOFTWARE.
 
 ---
 
-The code in this repository is licensed as above. It reimplements a method
-published by Sample et al. (2019), Nature Biotechnology 37:803-809,
-doi:10.1038/s41587-019-0164-5, and uses data deposited at NCBI GEO under
-accession GSE114002. That publication and that data set carry their own terms
-and are not covered by this license.
+The code in this repository is licensed as above. It extends a re-run of the
+cell-type annotation benchmark of Abdelaal et al. (2019), Genome Biology
+20:194, doi:10.1186/s13059-019-1795-z. It uses the CITE-seq data of Hao et al.
+(2021), Cell 184:3573-3587, deposited at NCBI GEO under accession GSE164378,
+and the benchmark's filtered data collection on Zenodo
+(doi:10.5281/zenodo.3357167, CC BY 4.0), which holds the PbmcBench data of
+Ding et al. (2020), Nature Biotechnology 38:737-746, and four human pancreas
+data sets. Those publications and data sets carry their own terms and are not
+covered by this license.

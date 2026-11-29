@@ -1,0 +1,80 @@
+{
+ "hao/GSE164378_sc.meta.data_3P.csv.gz": {
+  "bytes": 3119866,
+  "fetched": "2026-11-29",
+  "sha256": "eaf9acf53cf24c86ebf6228ebef4f0bf682c5ea8c7018a3aa42a386a28f232ab",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164378/suppl/GSE164378_sc.meta.data_3P.csv.gz"
+ },
+ "hao/GSM5008737_RNA_3P-barcodes.tsv.gz": {
+  "bytes": 683095,
+  "fetched": "2026-11-29",
+  "sha256": "aae8e3ab848d9b80a3c52bde969e81c6696db2c778e9747603d0c24e6a86cee2",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5008nnn/GSM5008737/suppl/GSM5008737_RNA_3P-barcodes.tsv.gz"
+ },
+ "hao/GSM5008737_RNA_3P-features.tsv.gz": {
+  "bytes": 233354,
+  "fetched": "2026-11-29",
+  "sha256": "9f3a435942cab5fa1bf41aac342d17ec4818d8c20139b5bcb3713cdedfdee7d1",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5008nnn/GSM5008737/suppl/GSM5008737_RNA_3P-features.tsv.gz"
+ },
+ "hao/GSM5008737_RNA_3P-matrix.mtx.gz": {
+  "bytes": 1125353463,
+  "fetched": "2026-11-29",
+  "sha256": "0ecba0d5463c9ecf53b1f191a4c1629cee02c99741d5e442ef3a2154b3ab0af4",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5008nnn/GSM5008737/suppl/GSM5008737_RNA_3P-matrix.mtx.gz"
+ },
+ "hao/GSM5008738_ADT_3P-barcodes.tsv.gz": {
+  "bytes": 683095,
+  "fetched": "2026-11-29",
+  "sha256": "aae8e3ab848d9b80a3c52bde969e81c6696db2c778e9747603d0c24e6a86cee2",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5008nnn/GSM5008738/suppl/GSM5008738_ADT_3P-barcodes.tsv.gz"
+ },
+ "hao/GSM5008738_ADT_3P-features.tsv.gz": {
+  "bytes": 1373,
+  "fetched": "2026-11-29",
+  "sha256": "9b45aa53f6db161838ff2e3b8fe012fa6d62c87f8b8df44a1035fe1fa281939b",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5008nnn/GSM5008738/suppl/GSM5008738_ADT_3P-features.tsv.gz"
+ },
+ "hao/GSM5008738_ADT_3P-matrix.mtx.gz": {
+  "bytes": 104745344,
+  "fetched": "2026-11-29",
+  "sha256": "56cf1f5332fe1857a46c95f1a35a0fa1870551dde3c1430f29b796f7272893b7",
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5008nnn/GSM5008738/suppl/GSM5008738_ADT_3P-matrix.mtx.gz"
+ },
+ "pancreas/Combined_HumanPancreas_data.csv": {
+  "bytes": 463236134,
+  "fetched": "2026-11-29",
+  "sha256": "2bcaca41426e55b926421fb258ab1ee4c9e4395f1fd08109da4cfd7b3355862d",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1 :: Inter-dataset/Pancreatic/Combined_HumanPancreas_data.csv"
+ },
+ "pancreas/Labels.csv": {
+  "bytes": 87653,
+  "fetched": "2026-11-29",
+  "sha256": "7e624d49e3102e110093d837aa3fd49b3c7ea82c1698c46c3cefe14dd6d5008e",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1 :: Inter-dataset/Pancreatic/Labels.csv"
+ },
+ "pancreas/ReadME.txt": {
+  "bytes": 584,
+  "fetched": "2026-11-29",
+  "sha256": "dd57b253cf14a516630a9dbd57e60eaaa50e90208f266848723d5804ecb40d1c",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1 :: Inter-dataset/Pancreatic/ReadME.txt"
+ },
+ "pancreas/Statistics.xlsx": {
+  "bytes": 9455,
+  "fetched": "2026-11-29",
+  "sha256": "73f312a1967ae458a89d1cf6e36af9db4bd8cb62370b08497277dceaac668143",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1 :: Inter-dataset/Pancreatic/Statistics.xlsx"
+ },
+ "pbmcbench/Marker_Genes_Classifiers_Labels.csv": {
+  "bytes": 491368,
+  "fetched": "2026-11-29",
+  "sha256": "06c9e3e41f5a23158416a00a37a96ca69753e94707b2f42f57819d66cf6dcd3a",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1 :: Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Marker_Genes_Classifiers_Labels.csv"
+ },
+ "pbmcbench/Marker_Genes_Classifiers_data.csv": {
+  "bytes": 2086934162,
+  "fetched": "2026-11-29",
+  "sha256": "1d2a547196fb3b03b8379445a2cffc389f394e9c6e44613bae12e7f42af57201",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1 :: Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Marker_Genes_Classifiers_data.csv"
+ }
+}

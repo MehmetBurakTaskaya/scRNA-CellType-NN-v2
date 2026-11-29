@@ -1,0 +1,52 @@
+{
+ "cells": 10150,
+ "genes_in_table": 15642,
+ "genes_detected": 15633,
+ "median_genes_per_cell": 2388.5,
+ "median_counts_per_cell": 7424.0,
+ "labels": {
+  "alpha": 4865,
+  "beta": 3702,
+  "delta": 950,
+  "gamma": 633
+ },
+ "groups": {
+  "Baron Human": {
+   "cells": 5707,
+   "labels": {
+    "alpha": 2326,
+    "beta": 2525,
+    "delta": 601,
+    "gamma": 255
+   }
+  },
+  "Muraro": {
+   "cells": 1554,
+   "labels": {
+    "alpha": 812,
+    "beta": 448,
+    "delta": 193,
+    "gamma": 101
+   }
+  },
+  "Segerstolpe": {
+   "cells": 1440,
+   "labels": {
+    "alpha": 872,
+    "beta": 263,
+    "delta": 110,
+    "gamma": 195
+   }
+  },
+  "Xin": {
+   "cells": 1449,
+   "labels": {
+    "alpha": 855,
+    "beta": 466,
+    "delta": 46,
+    "gamma": 82
+   }
+  }
+ },
+ "h5ad_bytes": 253106716
+}

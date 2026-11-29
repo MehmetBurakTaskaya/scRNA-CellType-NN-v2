@@ -1,0 +1,169 @@
+{
+ "frozen": "2026-11-29T14:00:58",
+ "preprocessing": {
+  "n_hvg": 2000,
+  "hvg_flavor": "seurat",
+  "target_sum": 10000.0,
+  "clip": 10.0,
+  "n_pcs": 50,
+  "min_cells": 10
+ },
+ "models": {
+  "logreg_C_grid_A": [
+   0.01,
+   0.1,
+   1.0
+  ],
+  "logreg_C_B_C": 1.0,
+  "svm_C": 0.01,
+  "knn_k": 5,
+  "mlp_grid_A": [
+   {
+    "hidden": [
+     256
+    ],
+    "dropout": 0.2
+   },
+   {
+    "hidden": [
+     256
+    ],
+    "dropout": 0.5
+   },
+   {
+    "hidden": [
+     512,
+     128
+    ],
+    "dropout": 0.2
+   },
+   {
+    "hidden": [
+     512,
+     128
+    ],
+    "dropout": 0.5
+   }
+  ],
+  "mlp_default_B_C": {
+   "hidden": [
+    256
+   ],
+   "dropout": 0.2
+  },
+  "mlp_fixed": {
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "batch_size": 128,
+   "max_epochs": 50,
+   "patience": 5
+  },
+  "mlp_seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "experiments": {
+  "A": {
+   "data": "hao, 5000 cells per donor, seed 0",
+   "label": "celltype.l2",
+   "folds": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+   ],
+   "inner_validation": "next donor in cyclic order"
+  },
+  "B": {
+   "data": "pbmcbench",
+   "train": [
+    "10Xv2",
+    "Drop-seq",
+    "inDrop",
+    "Seq-Well"
+   ],
+   "test": [
+    "10Xv2",
+    "Drop-seq",
+    "inDrop",
+    "Seq-Well",
+    "Smart-Seq2",
+    "CEL-Seq2"
+   ],
+   "arms": [
+    "pca",
+    "harmony"
+   ],
+   "harmony": "harmonypy 0.0.10, batch = train vs test, seed 0"
+  },
+  "C": {
+   "data": "pancreas combined, unaligned",
+   "folds": [
+    "Baron Human",
+    "Muraro",
+    "Segerstolpe",
+    "Xin"
+   ]
+  },
+  "novelty": {
+   "train": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "test": [
+    "P7",
+    "P8"
+   ],
+   "tasks": [
+    "t_cells",
+    "cd4_t",
+    "cd4_tem"
+   ],
+   "probability_threshold": 0.7,
+   "distance": "mean distance to 10 nearest training cells in 50-PC space; 99th percentile of calibration"
+  },
+  "learning_curve": {
+   "pool": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "evaluate": "P7",
+   "sizes": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    20000,
+    30000
+   ],
+   "repeats": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "code_sha256": {
+  "scripts/pipeline.py": "de3d3ce39deaafcd009534714399661364c9147f335a3a2bcf739705f5d0f948",
+  "scripts/05_experiment_a.py": "fd83a62389b7caf673855014a05a2eccec167ab4c8d3bdbdb65002256c9982f5",
+  "scripts/06_experiment_b.py": "e4090bbedf62eac960d843d59d54554ae48c0adbb843e1962ed55f0bf998f6fd",
+  "scripts/07_experiment_c.py": "7efd228f064392452e46c38346d712ff296f688e0549f884fc9389177c491938",
+  "scripts/08_novelty.py": "bb068d402b35a8e9399ad5b33b02ee44e7941fe985b32826464eba7df883d311",
+  "scripts/09_learning_curve.py": "908f120c059bfaa5e1ee7c74f57a17b729dcd9fd9a0c8ee7f0440a393d02754e"
+ }
+}

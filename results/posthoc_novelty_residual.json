@@ -1,0 +1,27 @@
+{
+ "note": "post-hoc, exploratory; written after the novelty results were seen",
+ "t_cells": {
+  "residual_median_unseen": 0.8112934827804565,
+  "residual_median_known": 0.7051233053207397,
+  "auroc_residual": 0.8771342868674321,
+  "auroc_distance": 0.8402679090231889,
+  "auroc_logreg_uncertainty": 0.9105242971689482,
+  "auroc_mlp_uncertainty_mean_of_seeds": 0.9136390941528424
+ },
+ "cd4_t": {
+  "residual_median_unseen": 0.8076789379119873,
+  "residual_median_known": 0.7032816410064697,
+  "auroc_residual": 0.8356394452553034,
+  "auroc_distance": 0.2257779262724134,
+  "auroc_logreg_uncertainty": 0.8928053762873606,
+  "auroc_mlp_uncertainty_mean_of_seeds": 0.8707442902835661
+ },
+ "cd4_tem": {
+  "residual_median_unseen": 0.8250564336776733,
+  "residual_median_known": 0.7098425626754761,
+  "auroc_residual": 0.8385100629174458,
+  "auroc_distance": 0.29341192242359926,
+  "auroc_logreg_uncertainty": 0.7593625847217707,
+  "auroc_mlp_uncertainty_mean_of_seeds": 0.792243429485361
+ }
+}

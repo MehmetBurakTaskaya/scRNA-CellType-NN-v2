@@ -1,0 +1,52 @@
+# Measured on the project machine on 2026-11-29: Windows 11, Python 3.12.3, 16 logical cores, no GPU.
+# torch is the CPU build:
+#
+#   python -m pip install torch==2.9.1+cpu \
+#       --index-url https://download.pytorch.org/whl/cpu \
+#       --extra-index-url https://pypi.org/simple
+#
+# scanpy 1.11.x is the newest series that runs on numpy 1.26. harmonypy 0.0.10 is pure Python; newer
+# releases ship compiled wheels that have no Windows build. Every version below is the one actually used.
+
+# Core
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.14.0
+scikit-learn==1.5.1
+h5py==3.11.0
+
+# Neural network (CPU only)
+torch==2.9.1+cpu
+
+# Single-cell and batch correction
+scanpy==1.11.5
+anndata==0.12.19
+harmonypy==0.0.10
+numba==0.68.1
+llvmlite==0.50.0
+umap-learn==0.5.7
+pynndescent==0.7.0
+statsmodels==0.15.0
+patsy==1.0.3
+seaborn==0.13.2
+natsort==8.4.0
+session-info2==0.4.2
+legacy-api-wrap==1.5
+array-api-compat==1.16.0
+zarr==3.1.5
+numcodecs==0.16.6
+packaging==24.2
+
+# Plotting and I/O
+matplotlib==3.8.4
+openpyxl==3.1.2
+networkx==3.3
+joblib==1.4.2
+
+# Notebook (only to re-execute notebook/walkthrough.ipynb)
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+
+# Development only: the unit tests
+pytest==8.2.2

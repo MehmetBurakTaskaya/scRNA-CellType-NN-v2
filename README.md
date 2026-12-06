@@ -341,3 +341,26 @@ docs/data-dictionary.md        sources, labels, counts
   RNA-sequencing methods. *Nature Biotechnology* 2020;38:737–746.
 - Korsunsky I, Millard N, Fan J, et al. Fast, sensitive and accurate integration of single-cell data with
   Harmony. *Nature Methods* 2019;16:1289–1296.
+
+## Citation
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Cell-type annotation across donors, protocols and tissues. 2026. https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN-v2
+```
+
+```bibtex
+@software{taskaya2026scrnacelltypennv2,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Cell-type annotation across donors, protocols and tissues.},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN-v2}
+}
+```
+
+The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.

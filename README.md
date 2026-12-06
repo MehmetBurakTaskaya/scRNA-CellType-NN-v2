@@ -351,13 +351,15 @@ If you use this repository — its code, its figures, its numbers or its finding
 **To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
 
 ```
-Mehmet Burak Taşkaya. Cell-type annotation across donors, protocols and tissues. 2026. https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN-v2
+Mehmet Burak Taşkaya. Cell-type annotation across donors, protocols and
+tissues. 2026. https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN-v2
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
 @software{taskaya2026scrnacelltypennv2,
   author = {Taşkaya, Mehmet Burak},
-  title  = {Cell-type annotation across donors, protocols and tissues.},
+  title  = {Cell-type annotation across donors, protocols and tissues},
   year   = {2026},
   url    = {https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN-v2}
 }
